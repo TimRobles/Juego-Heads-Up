@@ -1,0 +1,50 @@
+Rojo
+Azul
+Verde
+Amarillo
+Naranja
+Morado
+Rosa
+Marrón
+Negro
+Blanco
+Gris
+Celeste
+Turquesa
+Violeta
+Lila
+Magenta
+Cian
+Beige
+Ocre
+Salmón
+Coral
+Granate
+Borgoña
+Mostaza
+Azul marino
+Azul eléctrico
+Verde lima
+Verde oliva
+Verde menta
+Jade
+Marfil
+Ámbar
+Bronce
+Plata
+Oro
+Carmesí
+Fucsia
+Índigo
+Siena
+Terracota
+Caqui
+Perla
+Lavanda
+Púrpura
+Cobre
+Rojo oscuro
+Rosa pálido
+Verde botella
+Azul petróleo
+Turquesa claro

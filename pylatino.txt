@@ -1,0 +1,44 @@
+Karel
+ciclo for
+ciclo while
+condicional if
+Else
+Función
+Parámetro
+Valor de retorno
+Pylatino
+Listas
+Lectura de archivos
+Índice
+Imprimir
+Zumbador
+Principal
+Entrada
+Girar a la derecha
+Diagnóstico
+Cadena
+Entero
+Float
+Booleano
+Rango
+Estilo
+Gráficos
+Constante
+Stanford
+Código en su lugar
+Ciencia de datos
+Buenos tiempos
+Burrito
+Tostadora
+Maleta
+URL
+Equipo docente
+Mentor
+Secciones
+Garabatos
+Círculos aleatorios
+Código inicial
+Python
+Variable
+For Each
+Aleatorio
